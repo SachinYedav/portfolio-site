@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pawan Kumar — Portfolio</title>
+    <link rel="icon" href="assets/favicon.png" />
+    <meta
+      name="description"
+      content="Pawan Kumar — Supervisor & Office Specialist (MS Excel, Word, PowerPoint). Modern portfolio showing projects, skills, and contact."
+    />
+
+    <!-- SEO Meta Tags -->
+    <link rel="canonical" href="https://SachinYedav.github.io/portfolio-site" />
+    <meta property="og:title" content="Pawan Kumar — Portfolio" />
+    <meta
+      property="og:description"
+      content="Pawan Kumar — Supervisor & Office Specialist (MS Excel, Word, PowerPoint). Modern portfolio showing projects, skills, and contact."
+    />
+    <meta
+      property="og:image"
+      content="https://SachinYedav.github.io/portfolio-site/assets/profile.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://SachinYedav.github.io/portfolio-site"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="assets/preview.jpg" />
+    <meta name="twitter:title" content="Pawan Kumar — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Pawan Kumar — Supervisor & Office Specialist (MS Excel, Word, PowerPoint). Modern portfolio showing projects, skills, and contact."
+    />
+    <meta
+      name="twitter:image"
+      content="https://SachinYedav.github.io/portfolio-site/assets/profile.jpg"
+    />
+
+    <!-- Fonts & Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">
+          <div class="badge">P</div>
+          <div>
+            <div class="fw-700">Pawan Kumar</div>
+            <div class="small-text muted">Supervisor — Office Specialist</div>
+          </div>
+        </div>
+
+        <nav>
+          <ul id="mainNav">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </header>
+
+      <main>
+        <section id="home" class="hero">
+          <div class="intro">
+            <small>Welcome to my site</small>
+            <h1>
+              Hi, I'm <span class="accent">Pawan Kumar</span>, a <br />
+              <span class="accent-2">Supervisor</span>
+            </h1>
+            <p class="lead">
+              A reliable, detail-oriented supervisor currently working in a
+              corporate environment. Strong skills in MS Excel, MS Word and
+              PowerPoint — capable of organizing teams, managing documentation,
+              and delivering accurate reports.
+            </p>
+
+            <div class="summary">
+              <div class="skill-pill">MS Excel (Advanced)</div>
+              <div class="skill-pill">MS Word</div>
+              <div class="skill-pill">PowerPoint</div>
+            </div>
+
+            <div class="cta">
+              <button class="btn btn-primary" id="hireBtn">Hire me !</button>
+              <a
+                class="btn btn-primary"
+                id="downloadCV"
+                href="assets/Pawan_Kumar_CV.pdf"
+                download
+                >Download CV</a
+              >
+              <a class="btn btn-outline" href="#projects">See My Project</a>
+            </div>
+          </div>
+
+          <div class="profile-wrap">
+            <div class="frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Pawan Kumar portrait"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section id="about">
+          <div class="grid">
+            <div class="card">
+              <h3>About</h3>
+              <p class="muted">
+                Experienced supervisor with excellent office software skills. I
+                focus on process improvement, accurate reporting, and team
+                coordination.
+              </p>
+
+              <ul class="about-list">
+                <li>Current role: Supervisor at a leading firm</li>
+                <li>
+                  Expertise: Excel (pivot tables, v-lookups, macros), Word
+                  (templates, long-doc management), PowerPoint (presentations
+                  for stakeholders)
+                </li>
+                <li>Soft skills: Leadership, communication, time-management</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Contact</h3>
+              <p class="muted">
+                Open to freelance, consultancy, or full-time opportunities.
+              </p>
+              <div class="mt-12">
+                <div class="muted">Email</div>
+                <div class="flex-row mt-8">
+                  <div class="fw-600">pawankumar@gmail.com</div>
+                  <button class="btn" id="copyEmail">Copy</button>
+                </div>
+              </div>
+
+              <div class="mt-18">
+                <div class="muted">Quick Stats</div>
+                <div class="flex-wrap mt-8">
+                  <div class="skill-pill">5+ years experience</div>
+                  <div class="skill-pill">100+ reports made</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Skills & Tools</h3>
+              <div class="skills-list">
+                <div>
+                  • MS Excel — pivot tables, VLOOKUP, conditional formatting,
+                  basic macros
+                </div>
+                <div>• MS Word — templates, styles, document automation</div>
+                <div>• PowerPoint — stakeholder-ready decks, templates</div>
+                <div>• Process documentation, team coordination</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="projects">
+          <h2 class="mt-20">Selected Work</h2>
+          <div class="mt-12 grid" id="projectsList"></div>
+        </section>
+
+        <section id="contact">
+          <h2 class="mt-36">Get in touch</h2>
+          <div class="contact-grid">
+            <div class="card">
+              <form class="contact-form" id="contactForm" novalidate>
+                <label for="name">Your name</label>
+                <input type="text" id="name" placeholder="Your name" required />
+                <label for="email">Your email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Your email"
+                  required
+                />
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Message"
+                  required
+                ></textarea>
+                <button class="btn btn-primary" type="submit">
+                  Send message
+                </button>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="muted">Availability</div>
+              <div class="mt-8">Weekdays: 9:00 — 18:00</div>
+              <div class="mt-18">
+                <div class="muted">Location</div>
+                <div class="mt-8">India</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="simple-footer">
+        <hr class="footer-line" />
+
+        <div class="footer-inner">
+          <ul class="footer-social">
+            <li>
+              <a href="https://www.instagram.com/ahir_yadhu3733"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ahir_yadhu3733/"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ahir_yadhu3733"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ahir_yadhu3733"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+            </li>
+          </ul>
+
+          <p class="footer-center-text">
+            Designed & Developed by <strong><i>Sachin Yadav</i></strong>
+          </p>
+
+          <p class="footer-right-text">
+            © <span id="year"></span> Pawan Kumar. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Modal & Toast -->
+    <div class="backdrop" id="backdrop">
+      <div class="modal">
+        <div class="modal-head">
+          <h3 id="modalTitle">Title</h3>
+          <div class="flex-row">
+            <button class="btn hidden" id="modalSecondary"></button>
+            <button class="close-btn" id="modalClose">✕</button>
+          </div>
+        </div>
+        <div class="modal-body" id="modalBody">Content</div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
